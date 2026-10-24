@@ -1,6 +1,7 @@
-# Republik dalam Angka
+# Indonesia in Data
 
-> (usulan nama; nama awal: "Pemerintah dari Data", bisa diganti satu baris di `src/lib/site.ts`)
+> (nama bisa diganti satu baris di `src/lib/site.ts`; sebelumnya sempat memakai
+> "Republik dalam Angka" dan "Pemerintah dari Data")
 
 Situs statistik kinerja pemerintah Indonesia: presiden, DPR, kabinet, tahun demi
 tahun dari era Soekarno sampai hari ini. Landing page publik ("coming soon"),

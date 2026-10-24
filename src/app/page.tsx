@@ -77,7 +77,7 @@ export default function LandingPage() {
                 <span className="tnum font-mono text-[10px] tracking-[0.18em] text-inksoft">
                   SPESIMEN ANGKA · {pop2024.year}
                 </span>
-                <span className="tnum font-mono text-[10px] text-inksoft">RDA</span>
+                <span className="tnum font-mono text-[10px] text-inksoft">IID</span>
               </div>
               <dl className="divide-y divide-ink/15 px-4">
                 {[

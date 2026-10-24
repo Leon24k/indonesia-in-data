@@ -1,4 +1,4 @@
-# DESIGN.md — Republik dalam Angka
+# DESIGN.md — Indonesia in Data
 
 <!-- impeccable:design-schema 1 -->
 

@@ -55,9 +55,9 @@ macro from Soekarno era in one interface. [inferred from brief]
 
 ## Brand Commitments
 
-- Name: user proposed "Pemerintah dari Data" and explicitly invited catchier
-  proposals — delegated for this build (recommended: "Republik dalam Angka",
-  changeable in src/lib/site.ts). [confirmed delegation]
+- Name: final name chosen by the owner: "Indonesia in Data" (earlier working
+  titles: "Pemerintah dari Data", "Republik dalam Angka"; changeable in
+  src/lib/site.ts). [confirmed by owner]
 - Language: Indonesian. [confirmed]
 - Not affiliated with any government body; disclaimer required. [inferred]
 
