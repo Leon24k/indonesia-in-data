@@ -54,20 +54,21 @@ export default function LandingPage() {
               satu lembar angka.
             </h1>
             <p className="mt-6 max-w-xl text-base leading-relaxed text-inksoft sm:text-lg">
-              Kinerja pemerintah Indonesia tahun demi tahun: presiden, DPR, kementerian, dari era
-              Soekarno sampai hari ini. Ekonomi, kemiskinan, korupsi, legislasi, pemilu. Setiap angka
-              punya sumber, dan setiap lubang data dinyatakan apa adanya.
+              Kinerja pemerintah Indonesia dari kemerdekaan hingga hari ini: presiden, DPR, dan
+              kementerian, tahun demi tahun. Ekonomi, kemiskinan, korupsi, legislasi, pemilu.
+              Setiap angka mencantumkan sumbernya; bila data belum tersedia, kami menampilkannya
+              apa adanya.
             </p>
             <div className="mt-9 flex flex-wrap items-center gap-4">
               <Link href="/login" className="btn-intaglio btn-merah px-6 py-3 text-sm font-semibold">
                 Masuk dengan Google
               </Link>
               <a href="#isi" className="text-sm font-semibold underline decoration-ink/40 underline-offset-4 hover:decoration-ink">
-                Lihat dulu isinya ↓
+                Lihat cuplikan arsip ↓
               </a>
             </div>
             <p className="tnum mt-5 font-mono text-[11px] text-inksoft">
-              Arsip penuh gratis, hanya perlu akun Google, agar kami tahu siapa yang membaca.
+              Akses penuh gratis. Cukup masuk dengan akun Google.
             </p>
           </div>
 
@@ -104,7 +105,7 @@ export default function LandingPage() {
               </div>
             </div>
             <p className="tnum mt-2 text-right font-mono text-[9px] text-inksoft">
-              Empat dari {indicators.length} deret, diperbarui dari sumber resmi
+              Empat dari {indicators.length} deret, diambil langsung dari sumber resmi
             </p>
           </div>
         </div>
@@ -122,10 +123,11 @@ export default function LandingPage() {
           <div className="plate mt-6 px-3 pb-3 pt-4">
             <TimelineChart points={gdp.points} format="percent" from={1961} height={230} showEvents showLegend />
             <p className="mt-2 px-1 text-xs text-inksoft">
-              Pertumbuhan PDB riil 1961–{gdp.points[gdp.points.length - 1].year}. Pita hijau: era
-              presiden. Garis merah putus: krisis dan transisi kekuasaan.{" "}
+              Pertumbuhan PDB riil 1961–{gdp.points[gdp.points.length - 1].year}. Pita hijau
+              menandai era kepresidenan; garis merah putus menandai krisis dan pergantian
+              kekuasaan.{" "}
               <Link href="/login" className="font-semibold text-vault underline underline-offset-2">
-                Masuk untuk mengelusuri per era, per indikator, per tahun.
+                Masuk untuk menelusuri per era, per indikator, dan per tahun.
               </Link>
             </p>
           </div>
@@ -137,14 +139,14 @@ export default function LandingPage() {
         <div className="mx-auto max-w-ledger">
           <h2 className="font-display text-2xl font-bold sm:text-3xl">Dari Soekarno ke Prabowo</h2>
           <p className="mt-2 max-w-2xl text-sm text-inksoft">
-            Lebar tiap kolom = lama menjabat. Setiap era membawa kabinetnya, pemilunya, dan
-            angka-angkanya sendiri.
+            Lebar setiap kolom sebanding dengan lama menjabat. Setiap era membawa kabinet,
+            pemilu, dan angka-angkanya sendiri.
           </p>
           <div className="mt-6">
             <EraStrip variant="landing" />
           </div>
           <p className="tnum mt-2 font-mono text-[10px] text-inksoft">
-            Kolom meminta login; arsip terbuka bagi siapa pun yang masuk dengan Google.
+            Setiap kolom terbuka bagi siapa saja yang masuk dengan akun Google.
           </p>
         </div>
       </section>
@@ -176,7 +178,7 @@ export default function LandingPage() {
       {/* ── Guncangan ── */}
       <section className="border-b border-ink bg-paperdeep/60 px-5 py-14 sm:px-8">
         <div className="mx-auto max-w-ledger">
-          <h2 className="font-display text-2xl font-bold sm:text-3xl">Angka yang berbalik di titik-titik merah</h2>
+          <h2 className="font-display text-2xl font-bold sm:text-3xl">Titik-titik merah tempat angka berbalik</h2>
           <ul className="mt-6 grid gap-x-10 gap-y-0 border-t border-ink sm:grid-cols-2 lg:grid-cols-3">
             {historicEvents.map((e) => (
               <li key={`${e.year}-${e.label}`} className="flex items-baseline gap-3 border-b border-ink/25 py-2.5">
@@ -192,10 +194,10 @@ export default function LandingPage() {
       <section className="relative overflow-hidden border-b border-ink px-5 py-16 sm:px-8">
         <GuillocheRosette className="pointer-events-none absolute -bottom-72 -left-56 h-[38rem] w-[38rem] select-none opacity-70" />
         <div className="relative mx-auto flex max-w-ledger flex-col items-start gap-5">
-          <h2 className="font-display text-2xl font-bold sm:text-3xl">Cetakan pertama, kabari saya</h2>
+          <h2 className="font-display text-2xl font-bold sm:text-3xl">Kabar cetakan pertama</h2>
           <p className="max-w-xl text-sm leading-relaxed text-inksoft">
-            Arsip beta dibuka bertahap per kategori. Tinggalkan email; kami kirim satu surel saat
-            cetak pertama siap, sesudah itu tidak ada spam.
+            Arsip dibuka bertahap per kategori. Tinggalkan alamat email Anda, dan kami mengirim
+            satu pemberitahuan saat arsip terbuka. Tidak ada kiriman lain setelahnya.
           </p>
           <WaitlistForm />
         </div>
@@ -215,9 +217,9 @@ export default function LandingPage() {
               1870–1960).
             </p>
             <p className="mt-3 text-sm leading-relaxed text-inksoft">
-              Angka resmi digambar garis penuh; estimasi dan angka yang belum terverifikasi
-              digambar putus-putus dengan labelnya. Era Soekarno memang bolong, dan kami
-              menunjukkan bolongnya, bukan menghalusinya.
+              Angka resmi digambar dengan garis penuh; estimasi dan angka yang belum terverifikasi
+              digambar putus-putus beserta labelnya. Rekam era Soekarno memang belum lengkap;
+              kekosongannya kami tampilkan apa adanya, bukan kami haluskan.
             </p>
           </div>
           <div className="text-sm">

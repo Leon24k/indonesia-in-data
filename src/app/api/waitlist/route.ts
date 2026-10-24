@@ -6,7 +6,7 @@ const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 const unavailable = () =>
   process.env.NODE_ENV === "development"
     ? "Waitlist belum aktif: konfigurasi Supabase dulu (lihat README bagian Setup)."
-    : "Waitlist sementara tidak tersedia. Coba beberapa saat lagi.";
+    : "Waitlist sementara tidak tersedia. Silakan coba beberapa saat lagi.";
 
 export async function POST(request: Request) {
   if (!isSupabaseConfigured()) {
