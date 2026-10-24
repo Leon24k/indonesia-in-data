@@ -8,15 +8,23 @@ seed 54540a7a, mode landing = Persuade, dashboard = Operate.
 
 ## Palet
 
-| Peran | Token | Nilai | Pemakaian |
-|---|---|---|---|
-| Kertas (ground) | `paper` | `#f4efe1` | Seluruh permukaan; terang dipilih dari scene: membaca statistik resmi di atas meja |
-| Kertas dalam | `paperdeep` | `#eae3cf` | Lapisan netral kedua (band bukti, hover panel) |
-| Tinta intaglio | `ink` | `#232720` | Teks utama, garis chart, bingkai pelat |
-| Tinta lembut | `inksoft` | `#5a6152` | Teks sekunder, ticks, kolofon |
-| Hijau lemari besi | `vault` | `#2e5641` | Struktur: pita era, tautan, nilai positif; opasitas 4–13% untuk band |
-| Merah stempel | `merah` | `#b3271e` | SATU sinyal: CTA utama, stempel SEGERA, guncangan, mutu data non-resmi, fokus |
-| Kuning kuningan | `brass` | `#8a6d1f` | Peringatan setup (dipakai hemat) |
+Dua rezim cahaya lewat CSS variables (`:root` / `.dark`), satu set token:
+
+| Peran | Token | Siang (kertas) | Malam (lemari besi) | Pemakaian |
+|---|---|---|---|---|
+| Kertas (ground) | `paper` | `#f4efe1` | `#141a16` | Seluruh permukaan |
+| Kertas dalam | `paperdeep` | `#eae3cf` | `#1b231d` | Lapisan netral kedua |
+| Tinta intaglio | `ink` | `#232720` | `#e9e4d3` | Teks utama, garis chart, bingkai pelat |
+| Tinta lembut | `inksoft` | `#5a6152` | `#a8ae9e` | Teks sekunder, ticks |
+| Hijau lemari besi | `vault` | `#2e5641` | `#7fb98d` | Struktur: pita era, tautan, nilai positif |
+| Merah stempel | `merah` (+`--c-merah-deep` hover) | `#b3271e` | `#d96a5e` | SATU sinyal: CTA, stempel, guncangan, fokus |
+| Kuning kuningan | `brass` | `#8a6d1f` | `#d4b25e` | Peringatan setup (hemat) |
+
+Malam bukan sekadar inversi: kertas menjadi hijau-tinta gelap, tinta menjadi
+gading, dan merah dinaikkan terangnya agar kontras bertahan. Toggle di header
+menyimpan pilihan di localStorage, mengikuti `prefers-color-scheme` saat pertama
+kali, dan mengumumkan event `themechange` yang dibaca chart (recharts butuh
+warna imperatif). Skrip kecil di atas body menerapkan kelas sebelum cat pertama.
 
 Strategi warna: Committed (hijau membawa struktur, merah hanya sinyal).
 Pita era dibedakan lewat TINTS berulang `[.10,.045,.13,.075,.10,.045,.075,.13]`

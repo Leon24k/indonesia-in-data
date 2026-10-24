@@ -35,7 +35,14 @@ export function GuillocheRosette({ className = "" }: { className?: string }) {
   return (
     <svg viewBox="0 0 800 800" className={className} aria-hidden="true">
       {DEFAULT_RINGS.map((r, i) => (
-        <path key={i} d={ringPath(r)} fill="none" stroke="#232720" strokeWidth={0.7} opacity={r.op} />
+        <path
+          key={i}
+          d={ringPath(r)}
+          fill="none"
+          style={{ stroke: "rgb(var(--c-ink))" }}
+          strokeWidth={0.7}
+          opacity={r.op}
+        />
       ))}
     </svg>
   );
@@ -58,7 +65,7 @@ export function GuillocheBand({ className = "" }: { className?: string }) {
           const y = H / 2 + w.A * Math.sin((x / W) * Math.PI * 2 * w.k + w.phase);
           pts.push(`${x === 0 ? "M" : "L"}${x} ${y.toFixed(1)}`);
         }
-        return <path key={i} d={pts.join(" ")} fill="none" stroke="#2e5641" strokeWidth={0.8} opacity={w.op} />;
+        return <path key={i} d={pts.join(" ")} fill="none" style={{ stroke: "rgb(var(--c-vault))" }} strokeWidth={0.8} opacity={w.op} />;
       })}
     </svg>
   );

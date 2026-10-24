@@ -14,9 +14,32 @@ import {
 import type { EraBand, HistoricEvent, Point, ValueFormat } from "@/data/types";
 import { eraBands, historicEvents } from "@/data/eras";
 import { formatNumber, formatValue } from "@/lib/format";
+import { useIsDark } from "@/lib/useIsDark";
 
 /** Anggaran cahaya: tint hijau per era, bertingkat dan selang-seling. */
 const TINTS = [0.1, 0.045, 0.13, 0.075, 0.1, 0.045, 0.075, 0.13];
+
+/** Palet chart siang (kertas) / malam (lemari besi). */
+function useChartPalette() {
+  const dark = useIsDark();
+  return dark
+    ? {
+        ink: "rgb(233 228 211)",
+        soft: "rgb(168 174 158)",
+        grid: "rgba(233 228 211, 0.12)",
+        band: "rgb(127 185 141)",
+        merah: "rgb(217 106 94)",
+        dotFill: "rgb(20 26 22)",
+      }
+    : {
+        ink: "#232720",
+        soft: "#5a6152",
+        grid: "rgba(35, 39, 32, 0.12)",
+        band: "#2e5641",
+        merah: "#b3271e",
+        dotFill: "#f4efe1",
+      };
+}
 
 interface TooltipEntry {
   year: number;
@@ -63,6 +86,7 @@ export default function TimelineChart({
   showEvents?: boolean;
   showLegend?: boolean;
 }) {
+  const pal = useChartPalette();
   const minYear = from ?? (points.length ? points[0].year : 1945);
   const maxYear = to ?? (points.length ? points[points.length - 1].year : new Date().getFullYear());
 
@@ -85,7 +109,7 @@ export default function TimelineChart({
     ? historicEvents.filter((e) => e.year >= minYear && e.year <= maxYear)
     : [];
 
-  const monoTick = { fontSize: 9.5, fontFamily: "'Martian Mono', monospace", fill: "#5a6152" };
+  const monoTick = { fontSize: 9.5, fontFamily: "'Martian Mono', monospace", fill: pal.soft };
 
   return (
     <div>
@@ -97,7 +121,7 @@ export default function TimelineChart({
                 key={b.slug}
                 x1={b.from}
                 x2={b.to + 0.999}
-                fill="#2e5641"
+                fill={pal.band}
                 fillOpacity={(b as unknown as { tint: number }).tint}
                 stroke="none"
                 ifOverflow="extendDomain"
@@ -108,22 +132,22 @@ export default function TimelineChart({
                 <ReferenceLine
                   key={e.year}
                   x={e.year}
-                  stroke="#b3271e"
+                  stroke={pal.merah}
                   strokeWidth={0.9}
                   strokeDasharray="2 4"
                   ifOverflow="extendDomain"
                 />
               ))}
-            {format === "percent" && !logScale && <ReferenceLine y={0} stroke="#232720" strokeOpacity={0.35} />}
-            <CartesianGrid stroke="#232720" strokeOpacity={0.1} vertical={false} />
+            {format === "percent" && !logScale && <ReferenceLine y={0} stroke={pal.ink} strokeOpacity={0.35} />}
+            <CartesianGrid stroke={pal.grid} vertical={false} />
             <XAxis
               dataKey="year"
               type="number"
               domain={[minYear, maxYear]}
               ticks={tickYears}
               tick={monoTick}
-              tickLine={{ stroke: "#232720", strokeOpacity: 0.4 }}
-              axisLine={{ stroke: "#232720", strokeOpacity: 0.6 }}
+              tickLine={{ stroke: pal.ink, strokeOpacity: 0.4 }}
+              axisLine={{ stroke: pal.ink, strokeOpacity: 0.6 }}
               tickFormatter={(y: number) => `${y}`}
             />
             <YAxis
@@ -143,7 +167,7 @@ export default function TimelineChart({
             <Line
               type="linear"
               dataKey="v"
-              stroke="#232720"
+              stroke={pal.ink}
               strokeWidth={1.6}
               dot={false}
               connectNulls
@@ -152,10 +176,10 @@ export default function TimelineChart({
             <Line
               type="linear"
               dataKey="v2"
-              stroke="#232720"
+              stroke={pal.ink}
               strokeWidth={1.4}
               strokeDasharray="5 3"
-              dot={{ r: 1.6, fill: "#f4efe1", stroke: "#232720", strokeWidth: 1 }}
+              dot={{ r: 1.6, fill: pal.dotFill, stroke: pal.ink, strokeWidth: 1 }}
               connectNulls
               isAnimationActive={false}
             />

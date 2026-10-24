@@ -197,7 +197,7 @@ export default async function EraPage({ params }: Params) {
                     {e.results.map((r) => (
                       <li key={r.label} className="tnum flex items-center gap-2 font-mono text-[11px]">
                         <span className="w-36 shrink-0 truncate font-sans text-xs">{r.label}</span>
-                        <span className="h-2 border border-ink" style={{ width: `${Math.max(r.share, 2) * 1.6}px`, background: i === 0 ? "#2e5641" : "transparent" }} />
+                        <span className="h-2 border border-ink" style={{ width: `${Math.max(r.share, 2) * 1.6}px`, background: i === 0 ? "rgb(var(--c-vault))" : "transparent" }} />
                         <span className="font-bold">{formatPercent(r.share, 1)}</span>
                       </li>
                     ))}

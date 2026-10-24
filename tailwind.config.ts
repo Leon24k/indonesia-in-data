@@ -2,16 +2,17 @@ import type { Config } from "tailwindcss";
 
 const config: Config = {
   content: ["./src/**/*.{ts,tsx}"],
+  darkMode: "class",
   theme: {
     extend: {
       colors: {
-        paper: "#f4efe1",
-        paperdeep: "#eae3cf",
-        ink: "#232720",
-        inksoft: "#5a6152",
-        vault: "#2e5641",
-        merah: "#b3271e",
-        brass: "#8a6d1f",
+        paper: "rgb(var(--c-paper) / <alpha-value>)",
+        paperdeep: "rgb(var(--c-paperdeep) / <alpha-value>)",
+        ink: "rgb(var(--c-ink) / <alpha-value>)",
+        inksoft: "rgb(var(--c-inksoft) / <alpha-value>)",
+        vault: "rgb(var(--c-vault) / <alpha-value>)",
+        merah: "rgb(var(--c-merah) / <alpha-value>)",
+        brass: "rgb(var(--c-brass) / <alpha-value>)",
       },
       fontFamily: {
         display: ["Cinzel", "Georgia", "serif"],

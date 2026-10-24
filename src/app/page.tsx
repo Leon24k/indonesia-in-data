@@ -3,6 +3,7 @@ import EraStrip from "@/components/EraStrip";
 import TimelineChart from "@/components/charts/TimelineChart";
 import { GuillocheBand, GuillocheRosette } from "@/components/guilloche";
 import WaitlistForm from "@/components/landing/WaitlistForm";
+import ThemeToggle from "@/components/ThemeToggle";
 import { historicEvents } from "@/data/eras";
 import { categoryLabels, indicatorById, indicators } from "@/data/indicators";
 import { formatPeople, formatPercent, signed } from "@/lib/format";
@@ -31,9 +32,12 @@ export default function LandingPage() {
         <Link href="/" className="font-display text-sm font-bold tracking-[0.18em] sm:text-base">
           {site.name.toUpperCase()}
         </Link>
-        <Link href="/login" className="btn-intaglio px-4 py-1.5 text-xs font-semibold sm:text-sm">
-          Masuk
-        </Link>
+        <div className="flex items-center gap-3">
+          <ThemeToggle />
+          <Link href="/login" className="btn-intaglio px-4 py-1.5 text-xs font-semibold sm:text-sm">
+            Masuk
+          </Link>
+        </div>
       </header>
 
       <section className="relative overflow-hidden border-b border-ink">

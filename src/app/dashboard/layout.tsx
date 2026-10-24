@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { redirect } from "next/navigation";
 import EraStrip from "@/components/EraStrip";
+import ThemeToggle from "@/components/ThemeToggle";
 import { createClient, isSupabaseConfigured } from "@/lib/supabase/server";
 import { site } from "@/lib/site";
 
@@ -30,6 +31,7 @@ export default async function DashboardLayout({ children }: { children: React.Re
             <span className="tnum hidden max-w-[220px] truncate font-mono text-[10px] text-inksoft sm:inline">
               {user.email ?? "pembaca"}
             </span>
+            <ThemeToggle />
             <form action="/auth/signout" method="post">
               <button
                 type="submit"
