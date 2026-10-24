@@ -108,7 +108,7 @@ scripts/
 supabase/
   migrations/          # applied automatically by the "Supabase migrate" action
 .github/workflows/     # ci.yml · supabase-migrate.yml · data-refresh.yml
-docs/img/              # screenshots
+docs/                  # screenshots, design system (DESIGN.md), product brief (PRODUCT.md)
 ```
 
 The site name and tagline live in one place, `src/lib/site.ts`; change the line and the wordmark, titles, and metadata all follow.
