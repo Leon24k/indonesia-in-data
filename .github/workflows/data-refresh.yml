@@ -29,15 +29,16 @@ jobs:
         run: |
           node scripts/fetch-worldbank.mjs
           node scripts/fetch-owid.mjs
+          node scripts/scrape/peraturan-uu.mjs
 
       - name: Commit bila berubah
         run: |
           git config user.name "data-bot"
           git config user.email "actions@github.com"
-          git add src/data/wb/ src/data/owid/
+          git add src/data/wb/ src/data/owid/ src/data/jdih/
           if git diff --cached --quiet; then
             echo "Tidak ada perubahan data."
             exit 0
           fi
-          git commit -m "data: segarkan deret World Bank & OWID ($(date -u +%F))"
+          git commit -m "data: segarkan deret World Bank, OWID & JDIH ($(date -u +%F))"
           git push

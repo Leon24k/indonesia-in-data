@@ -1,7 +1,8 @@
 import type { Category, Indicator, Point } from "./types";
 import { wb, wbSource } from "./wb";
 import { owid, owidSources } from "./owid";
-import { cpiPoints, lawPoints, povertyPoints } from "./curated";
+import { jdih, jdihSources } from "./jdih";
+import { cpiPoints, povertyPoints } from "./curated";
 
 const rawIndicators: Indicator[] = [
   // ══════════ EKONOMI MAKRO ══════════
@@ -540,9 +541,10 @@ const rawIndicators: Indicator[] = [
     category: "dpr",
     format: "count",
     description:
-      "Produksi legislasi tahunan DPR. Estimasi awal dari rekap Formappi/Setneg 2014–2023, akan diganti hasil hitung otomatis dari basis data peraturan.go.id.",
-    source: "Rekapitulasi Formappi/Setneg (estimasi); verifikasi: peraturan.go.id",
-    points: lawPoints,
+      "Jumlah Undang-Undang yang disahkan tiap tahun menurut JDIH Setneg, dihitung otomatis dari peraturan.go.id (1945–sekarang). Basis hitungnya seluruh dokumen berjenis UU, termasuk pengesahan perjanjian internasional dan UU pembentukan daerah otonom baru, sehingga lebih tinggi dari rekap 'produksi legislasi DPR' versi lembaga pemantau.",
+    source: jdihSources.uuPerTahun,
+    sourceUrl: "https://peraturan.go.id/uu/rekapitulasi",
+    points: jdih.uuPerTahun,
   },
   {
     id: "kursi-perempuan",

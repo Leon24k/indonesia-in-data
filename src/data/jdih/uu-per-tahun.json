@@ -1,0 +1,414 @@
+[
+ {
+  "year": 1945,
+  "value": 1,
+  "quality": "resmi"
+ },
+ {
+  "year": 1946,
+  "value": 24,
+  "quality": "resmi"
+ },
+ {
+  "year": 1947,
+  "value": 41,
+  "quality": "resmi"
+ },
+ {
+  "year": 1948,
+  "value": 35,
+  "quality": "resmi"
+ },
+ {
+  "year": 1949,
+  "value": 12,
+  "quality": "resmi"
+ },
+ {
+  "year": 1950,
+  "value": 17,
+  "quality": "resmi"
+ },
+ {
+  "year": 1951,
+  "value": 24,
+  "quality": "resmi"
+ },
+ {
+  "year": 1952,
+  "value": 24,
+  "quality": "resmi"
+ },
+ {
+  "year": 1953,
+  "value": 37,
+  "quality": "resmi"
+ },
+ {
+  "year": 1954,
+  "value": 76,
+  "quality": "resmi"
+ },
+ {
+  "year": 1955,
+  "value": 12,
+  "quality": "resmi"
+ },
+ {
+  "year": 1956,
+  "value": 35,
+  "quality": "resmi"
+ },
+ {
+  "year": 1957,
+  "value": 80,
+  "quality": "resmi"
+ },
+ {
+  "year": 1958,
+  "value": 87,
+  "quality": "resmi"
+ },
+ {
+  "year": 1959,
+  "value": 29,
+  "quality": "resmi"
+ },
+ {
+  "year": 1960,
+  "value": 9,
+  "quality": "resmi"
+ },
+ {
+  "year": 1961,
+  "value": 22,
+  "quality": "resmi"
+ },
+ {
+  "year": 1962,
+  "value": 19,
+  "quality": "resmi"
+ },
+ {
+  "year": 1963,
+  "value": 14,
+  "quality": "resmi"
+ },
+ {
+  "year": 1964,
+  "value": 36,
+  "quality": "resmi"
+ },
+ {
+  "year": 1965,
+  "value": 22,
+  "quality": "resmi"
+ },
+ {
+  "year": 1966,
+  "value": 14,
+  "quality": "resmi"
+ },
+ {
+  "year": 1967,
+  "value": 14,
+  "quality": "resmi"
+ },
+ {
+  "year": 1968,
+  "value": 25,
+  "quality": "resmi"
+ },
+ {
+  "year": 1969,
+  "value": 16,
+  "quality": "resmi"
+ },
+ {
+  "year": 1970,
+  "value": 14,
+  "quality": "resmi"
+ },
+ {
+  "year": 1971,
+  "value": 13,
+  "quality": "resmi"
+ },
+ {
+  "year": 1972,
+  "value": 6,
+  "quality": "resmi"
+ },
+ {
+  "year": 1973,
+  "value": 7,
+  "quality": "resmi"
+ },
+ {
+  "year": 1974,
+  "value": 11,
+  "quality": "resmi"
+ },
+ {
+  "year": 1975,
+  "value": 5,
+  "quality": "resmi"
+ },
+ {
+  "year": 1976,
+  "value": 11,
+  "quality": "resmi"
+ },
+ {
+  "year": 1977,
+  "value": 2,
+  "quality": "resmi"
+ },
+ {
+  "year": 1978,
+  "value": 8,
+  "quality": "resmi"
+ },
+ {
+  "year": 1979,
+  "value": 5,
+  "quality": "resmi"
+ },
+ {
+  "year": 1980,
+  "value": 13,
+  "quality": "resmi"
+ },
+ {
+  "year": 1981,
+  "value": 8,
+  "quality": "resmi"
+ },
+ {
+  "year": 1982,
+  "value": 21,
+  "quality": "resmi"
+ },
+ {
+  "year": 1983,
+  "value": 8,
+  "quality": "resmi"
+ },
+ {
+  "year": 1984,
+  "value": 8,
+  "quality": "resmi"
+ },
+ {
+  "year": 1985,
+  "value": 17,
+  "quality": "resmi"
+ },
+ {
+  "year": 1986,
+  "value": 5,
+  "quality": "resmi"
+ },
+ {
+  "year": 1987,
+  "value": 8,
+  "quality": "resmi"
+ },
+ {
+  "year": 1988,
+  "value": 6,
+  "quality": "resmi"
+ },
+ {
+  "year": 1989,
+  "value": 7,
+  "quality": "resmi"
+ },
+ {
+  "year": 1990,
+  "value": 11,
+  "quality": "resmi"
+ },
+ {
+  "year": 1991,
+  "value": 7,
+  "quality": "resmi"
+ },
+ {
+  "year": 1992,
+  "value": 25,
+  "quality": "resmi"
+ },
+ {
+  "year": 1993,
+  "value": 7,
+  "quality": "resmi"
+ },
+ {
+  "year": 1994,
+  "value": 12,
+  "quality": "resmi"
+ },
+ {
+  "year": 1995,
+  "value": 13,
+  "quality": "resmi"
+ },
+ {
+  "year": 1996,
+  "value": 9,
+  "quality": "resmi"
+ },
+ {
+  "year": 1997,
+  "value": 32,
+  "quality": "resmi"
+ },
+ {
+  "year": 1998,
+  "value": 13,
+  "quality": "resmi"
+ },
+ {
+  "year": 1999,
+  "value": 56,
+  "quality": "resmi"
+ },
+ {
+  "year": 2000,
+  "value": 38,
+  "quality": "resmi"
+ },
+ {
+  "year": 2001,
+  "value": 22,
+  "quality": "resmi"
+ },
+ {
+  "year": 2002,
+  "value": 32,
+  "quality": "resmi"
+ },
+ {
+  "year": 2003,
+  "value": 41,
+  "quality": "resmi"
+ },
+ {
+  "year": 2004,
+  "value": 41,
+  "quality": "resmi"
+ },
+ {
+  "year": 2005,
+  "value": 14,
+  "quality": "resmi"
+ },
+ {
+  "year": 2006,
+  "value": 23,
+  "quality": "resmi"
+ },
+ {
+  "year": 2007,
+  "value": 48,
+  "quality": "resmi"
+ },
+ {
+  "year": 2008,
+  "value": 56,
+  "quality": "resmi"
+ },
+ {
+  "year": 2009,
+  "value": 52,
+  "quality": "resmi"
+ },
+ {
+  "year": 2010,
+  "value": 13,
+  "quality": "resmi"
+ },
+ {
+  "year": 2011,
+  "value": 24,
+  "quality": "resmi"
+ },
+ {
+  "year": 2012,
+  "value": 24,
+  "quality": "resmi"
+ },
+ {
+  "year": 2013,
+  "value": 24,
+  "quality": "resmi"
+ },
+ {
+  "year": 2014,
+  "value": 42,
+  "quality": "resmi"
+ },
+ {
+  "year": 2015,
+  "value": 14,
+  "quality": "resmi"
+ },
+ {
+  "year": 2016,
+  "value": 20,
+  "quality": "resmi"
+ },
+ {
+  "year": 2017,
+  "value": 18,
+  "quality": "resmi"
+ },
+ {
+  "year": 2018,
+  "value": 13,
+  "quality": "resmi"
+ },
+ {
+  "year": 2019,
+  "value": 24,
+  "quality": "resmi"
+ },
+ {
+  "year": 2020,
+  "value": 13,
+  "quality": "resmi"
+ },
+ {
+  "year": 2021,
+  "value": 11,
+  "quality": "resmi"
+ },
+ {
+  "year": 2022,
+  "value": 29,
+  "quality": "resmi"
+ },
+ {
+  "year": 2023,
+  "value": 22,
+  "quality": "resmi"
+ },
+ {
+  "year": 2024,
+  "value": 152,
+  "note": "Termasuk gelombang UU pembentukan daerah otonom baru dan pengesahan perjanjian",
+  "quality": "resmi"
+ },
+ {
+  "year": 2025,
+  "value": 22,
+  "quality": "resmi"
+ },
+ {
+  "year": 2026,
+  "value": 6,
+  "note": "Tahun berjalan",
+  "quality": "resmi"
+ }
+]
