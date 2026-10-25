@@ -10,6 +10,7 @@ import {
   pointAtYear,
   pointNearYear,
 } from "@/data/indicators";
+import { kabinetSizeByName, menteriMerahPutih } from "@/data/wiki";
 import { formatPercent, formatNumber, yearRange } from "@/lib/format";
 
 type Params = { params: { slug: string } };
@@ -148,35 +149,75 @@ export default async function EraPage({ params }: Params) {
       <section aria-label="Kabinet">
         <h2 className="font-display text-lg font-bold">Kabinet era ini ({cabinets.length})</h2>
         <div className="plate mt-3 overflow-x-auto px-4 py-4">
-          <table className="tnum w-full min-w-[540px] font-mono text-[11px]">
+          <table className="tnum w-full min-w-[580px] font-mono text-[11px]">
             <thead>
               <tr className="border-b border-ink/40 text-left text-[9.5px] tracking-wider text-inksoft">
                 <th className="py-1.5 pr-3 font-normal">KABINET</th>
                 <th className="py-1.5 pr-3 font-normal">PEMIMPIN</th>
                 <th className="py-1.5 pr-3 font-normal">MASA</th>
+                <th className="py-1.5 pr-3 text-right font-normal">MENTERI*</th>
                 <th className="py-1.5 font-normal">MUTU DATA</th>
               </tr>
             </thead>
             <tbody>
-              {cabinets.map((c) => (
-                <tr key={c.name} className="border-b border-ink/15 align-top last:border-0">
-                  <td className="py-2 pr-3 font-sans text-xs font-semibold">
-                    {c.name}
-                    {c.note && <span className="block text-[10px] font-normal text-inksoft">{c.note}</span>}
-                  </td>
-                  <td className="py-2 pr-3 text-inksoft">{c.head ?? "-"}</td>
-                  <td className="py-2 pr-3">
-                    {c.from} – {c.to}
-                  </td>
-                  <td className={`py-2 ${c.quality !== "resmi" ? "text-merah" : "text-inksoft"}`}>
-                    {c.quality === "resmi" ? "resmi" : c.quality === "estimasi" ? "estimasi" : "perlu verifikasi"}
-                  </td>
-                </tr>
-              ))}
+              {cabinets.map((c) => {
+                const size = kabinetSizeByName(c.name);
+                return (
+                  <tr key={c.name} className="border-b border-ink/15 align-top last:border-0">
+                    <td className="py-2 pr-3 font-sans text-xs font-semibold">
+                      {c.name}
+                      {c.note && <span className="block text-[10px] font-normal text-inksoft">{c.note}</span>}
+                    </td>
+                    <td className="py-2 pr-3 text-inksoft">{c.head ?? "-"}</td>
+                    <td className="py-2 pr-3">
+                      {c.from} – {c.to}
+                    </td>
+                    <td className="py-2 pr-3 text-right">{size ?? "-"}</td>
+                    <td className={`py-2 ${c.quality !== "resmi" ? "text-merah" : "text-inksoft"}`}>
+                      {c.quality === "resmi" ? "resmi" : c.quality === "estimasi" ? "estimasi" : "perlu verifikasi"}
+                    </td>
+                  </tr>
+                );
+              })}
             </tbody>
           </table>
+          <p className="tnum mt-2 font-mono text-[9px] text-inksoft">
+            * jumlah menteri dari artikel Wikipedia; tanda "-" berarti belum ada angka di artikelnya
+          </p>
         </div>
       </section>
+
+      {/* Susunan Kabinet Merah Putih (khusus era Prabowo) */}
+      {params.slug === "prabowo" && menteriMerahPutih.length > 0 && (
+        <section aria-label="Susunan menteri">
+          <h2 className="font-display text-lg font-bold">
+            Susunan Kabinet Merah Putih ({menteriMerahPutih.length} jabatan menteri)
+          </h2>
+          <div className="plate mt-3 max-h-[480px] overflow-y-auto px-4 py-4">
+            <table className="tnum w-full font-mono text-[11px]">
+              <thead className="sticky top-0 bg-paper">
+                <tr className="border-b border-ink/40 text-left text-[9.5px] tracking-wider text-inksoft">
+                  <th className="py-1.5 pr-3 font-normal">NAMA</th>
+                  <th className="py-1.5 pr-3 font-normal">JABATAN (BAHASA SUMBER)</th>
+                  <th className="py-1.5 font-normal">PARTAI/LATAR</th>
+                </tr>
+              </thead>
+              <tbody>
+                {menteriMerahPutih.map((m) => (
+                  <tr key={`${m.nama}-${m.kementerian}`} className="border-b border-ink/10 last:border-0">
+                    <td className="py-1.5 pr-3 font-sans text-xs font-semibold">{m.nama}</td>
+                    <td className="py-1.5 pr-3 text-inksoft">{m.kementerian}</td>
+                    <td className="py-1.5">{m.partai}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="tnum mt-2 font-mono text-[9px] text-inksoft">
+            Sumber: Wikipedia, diambil otomatis; kualitas perlu verifikasi
+          </p>
+        </section>
+      )}
 
       {/* Pemilu & guncangan */}
       <section className="grid gap-5 lg:grid-cols-2" aria-label="Pemilu dan guncangan">

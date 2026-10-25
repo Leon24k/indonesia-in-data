@@ -22,10 +22,12 @@ Forty-five indicator series (around 2,500 data points) plus curated political re
 | Fiscal | Tax revenue, government expenditure, central debt | World Bank (WDI) | 1972–2009 |
 | Structure | Industry & agriculture shares, employment by sector | World Bank (WDI) | 1983–2025 |
 | Welfare | Poverty (BPS), Gini, life expectancy, infant & maternal mortality, fertility, HDI | BPS, World Bank, UNDP | 1960–2024 |
+| Basic services | Basic water & sanitation, electricity access, stunting, undernourishment | World Bank (JMP/FAO) | 1991–2024 |
 | Education & health | Literacy, enrollment (primary/secondary/tertiary), education & health spending, DPT immunization | World Bank (WDI) | 1970–2025 |
 | Connectivity | Internet users, mobile subscriptions | World Bank (WDI) | 1990–2024 |
 | Governance | Corruption Perceptions Index; V-Dem liberal & electoral democracy indices (from 1900) | Transparency International, V-Dem via OWID | 1800–2025 |
-| Legislature | Laws enacted per year (estimate), women's share of parliament seats | Formappi/Setneg; World Bank (KPU/IPU) | 1955–2025 |
+| Legislature & regulation | Laws, government regulations (PP), and presidential regulations (Perpres) enacted per year, counted from JDIH; women's share of parliament seats | JDIH Setneg (peraturan.go.id), World Bank (KPU/IPU) | 1945–2026 |
+| Cabinets | Ministers per cabinet (from Wikipedia, where stated) and the full Red and White Cabinet roster | Wikipedia, scraped | 1945–2026 |
 
 Curated alongside the series: 8 presidential eras, 31 cabinets from Sjahrir I (1945) to Merah Putih (2024), 18 election results since 1955, and 12 historic shock events plotted on the charts.
 

@@ -3,6 +3,7 @@ import { wb, wbSource } from "./wb";
 import { owid, owidSources } from "./owid";
 import { jdih, jdihSources } from "./jdih";
 import { cpiPoints, povertyPoints } from "./curated";
+import { jumlahMenteriPoints, wikiSources } from "./wiki";
 
 const rawIndicators: Indicator[] = [
   // ══════════ EKONOMI MAKRO ══════════
@@ -493,6 +494,67 @@ const rawIndicators: Indicator[] = [
     points: wb.employmentServices,
   },
 
+  {
+    id: "sanitasi-dasar",
+    name: "Akses sanitasi dasar",
+    unit: "% penduduk",
+    category: "sosial",
+    format: "percent",
+    description:
+      "Penduduk dengan fasilitas sanitasi dasar (minimal jamban tertutup milik sendiri/berbagi). Naik dari 30% (2000) ke 78% (2024), salah satu lompatan infrastruktur terbesar dua dekade terakhir.",
+    source: wbSource("SH.STA.BASS.ZS", "JMP WHO/UNICEF"),
+    sourceUrl: "https://data.worldbank.org/indicator/SH.STA.BASS.ZS?locations=ID",
+    points: wb.basicSanitation,
+  },
+  {
+    id: "air-minum-dasar",
+    name: "Akses air minum dasar",
+    unit: "% penduduk",
+    category: "sosial",
+    format: "percent",
+    description:
+      "Penduduk dengan sumber air minum dasar yang layak: dari 74% (2000) ke 90% (2024).",
+    source: wbSource("SH.H2O.BASW.ZS", "JMP WHO/UNICEF"),
+    sourceUrl: "https://data.worldbank.org/indicator/SH.H2O.BASW.ZS?locations=ID",
+    points: wb.basicWater,
+  },
+  {
+    id: "akses-listrik",
+    name: "Akses listrik",
+    unit: "% penduduk",
+    category: "sosial",
+    format: "percent",
+    description:
+      "Rumah tangga berlistrik: dari 67% (1991) ke hampir 100% (2024), hasil program elektrifikasi desa lintas tiga era presiden.",
+    source: wbSource("EG.ELC.ACCS.ZS", "Tracking SDG7/IEA-WB"),
+    sourceUrl: "https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=ID",
+    points: wb.electricityAccess,
+  },
+  {
+    id: "stunting",
+    name: "Balita stunting",
+    unit: "% balita",
+    category: "sosial",
+    format: "percent",
+    description:
+      "Prevalensi balita gagal tumbuh (stunting, tinggi menurut usia): turun dari 40% (2000) ke 21% (2024), sasaran 14% RPJMN; angka ini menjadi salah satu indikator keberhasilan program gizi pemerintah.",
+    source: wbSource("SH.STA.STNT.ME.ZS", "UNICEF/WHO/WB Joint Malnutrition"),
+    sourceUrl: "https://data.worldbank.org/indicator/SH.STA.STNT.ME.ZS?locations=ID",
+    points: wb.stunting,
+  },
+  {
+    id: "gizi-kurang",
+    name: "Prevalensi kurang gizi",
+    unit: "% penduduk",
+    category: "sosial",
+    format: "percent",
+    description:
+      "Penduduk yang konsumsi kalorinya di bawah kebutuhan minimum: 18% (2001) menjadi 5–6% kini.",
+    source: wbSource("SN.ITK.DEFC.ZS", "FAO/SOFI"),
+    sourceUrl: "https://data.worldbank.org/indicator/SN.ITK.DEFC.ZS?locations=ID",
+    points: wb.undernourishment,
+  },
+
   // ══════════ TATA KELOLA & DEMOKRASI ══════════
   {
     id: "cpi-korupsi",
@@ -533,6 +595,18 @@ const rawIndicators: Indicator[] = [
     points: owid.vdemElectoral,
   },
 
+  {
+    id: "jumlah-menteri",
+    name: "Jumlah menteri per kabinet",
+    unit: "menteri",
+    category: "tata-kelola",
+    format: "count",
+    description:
+      "Ukuran kabinet pada awal masa jabatan, dari artikel Wikipedia yang memuat angkanya (16 dari 31 kabinet; yang belum memuat dibiarkan kosong). Tren panjangnya: kabinet parlementer 1950an relatif ramping, Orde Baru stabil di kisaran 25–32, lalu menggelembung di era Reformasi hingga 48 pada Kabinet Merah Putih. Dua kabinet dalam satu tahun dirangkum.",
+    source: wikiSources.kabinet,
+    points: jumlahMenteriPoints,
+  },
+
   // ══════════ DPR & LEGISLASI ══════════
   {
     id: "uu-disahkan",
@@ -545,6 +619,30 @@ const rawIndicators: Indicator[] = [
     source: jdihSources.uuPerTahun,
     sourceUrl: "https://peraturan.go.id/uu/rekapitulasi",
     points: jdih.uuPerTahun,
+  },
+  {
+    id: "pp-disahkan",
+    name: "PP disahkan per tahun",
+    unit: "peraturan pemerintah",
+    category: "dpr",
+    format: "count",
+    description:
+      "Peraturan Pemerintah (PP), regulasi pelaksana undang-undang yang diterbitkan pemerintah: 5.016 dokumen sejak 1945 menurut JDIH Setneg, dihitung otomatis. Bandingkan dengan deret UU: banyaknya PP per undang-undang mencerminkan beban regulasi eksekutif di tiap era.",
+    source: jdihSources.ppPerTahun,
+    sourceUrl: "https://peraturan.go.id/pp/rekapitulasi",
+    points: jdih.ppPerTahun,
+  },
+  {
+    id: "perpres-diterbitkan",
+    name: "Perpres diterbitkan per tahun",
+    unit: "peraturan presiden",
+    category: "dpr",
+    format: "count",
+    description:
+      "Peraturan Presiden menurut JDIH Setneg (koleksi lengkap mulai 1959): 2.677 dokumen. Lonjakan pasca-2000an mengikuti bergesernya instrumen regulasi dari Keppres ke Perpres setelah amandemen UUD.",
+    source: jdihSources.perpresPerTahun,
+    sourceUrl: "https://peraturan.go.id/perpres/rekapitulasi",
+    points: jdih.perpresPerTahun,
   },
   {
     id: "kursi-perempuan",
@@ -598,14 +696,14 @@ export const categoryLabels: Record<Category, string> = {
   ekonomi: "Ekonomi makro",
   sosial: "Sosial & kesejahteraan",
   "tata-kelola": "Tata kelola & demokrasi",
-  dpr: "DPR & legislasi",
+  dpr: "Legislasi & regulasi",
 };
 
 export const categoryDescriptions: Record<Category, string> = {
   ekonomi: "Pertumbuhan, harga, neraca pembayaran, anggaran, dan struktur produksi.",
   sosial: "Kemiskinan, kesehatan, pendidikan, penduduk, dan transformasi pekerjaan.",
-  "tata-kelola": "Korupsi dan kualitas demokrasi, diukur lintas rezim sejak 1900.",
-  dpr: "Produksi legislasi dan representasi di parlemen.",
+  "tata-kelola": "Korupsi, kualitas demokrasi, dan ukuran pemerintahan lintas rezim.",
+  dpr: "UU, PP, Perpres per tahun, dan representasi di parlemen.",
 };
 
 export const qualityLabels: Record<string, string> = {

@@ -1,0 +1,219 @@
+[
+ {
+  "slug": "sjahrir-1",
+  "name": "Kabinet Sjahrir I",
+  "wiki": "Sjahrir Cabinet",
+  "year": 1945,
+  "size": null
+ },
+ {
+  "slug": "sjahrir-2",
+  "name": "Kabinet Sjahrir II",
+  "wiki": "Second Sjahrir Cabinet",
+  "year": 1946,
+  "size": 24
+ },
+ {
+  "slug": "sjahrir-3",
+  "name": "Kabinet Sjahrir III",
+  "wiki": "Third Sjahrir Cabinet",
+  "year": 1946,
+  "size": 31
+ },
+ {
+  "slug": "amir-1",
+  "name": "Kabinet Amir Sjarifuddin I",
+  "wiki": "First Amir Sjarifuddin Cabinet",
+  "year": 1947,
+  "size": 31
+ },
+ {
+  "slug": "amir-2",
+  "name": "Kabinet Amir Sjarifuddin II",
+  "wiki": "Second Amir Sjarifuddin Cabinet",
+  "year": 1947,
+  "size": 32
+ },
+ {
+  "slug": "hatta-1",
+  "name": "Kabinet Hatta I",
+  "wiki": "Hatta Cabinet",
+  "year": 1948,
+  "size": null
+ },
+ {
+  "slug": "ris",
+  "name": "Kabinet RIS",
+  "wiki": "RIS Cabinet",
+  "year": 1949,
+  "size": null
+ },
+ {
+  "slug": "natsir",
+  "name": "Kabinet Natsir",
+  "wiki": "Natsir Cabinet",
+  "year": 1950,
+  "size": null
+ },
+ {
+  "slug": "sukiman",
+  "name": "Kabinet Sukiman",
+  "wiki": "Sukiman Cabinet",
+  "year": 1951,
+  "size": null
+ },
+ {
+  "slug": "wilopo",
+  "name": "Kabinet Wilopo",
+  "wiki": "Wilopo Cabinet",
+  "year": 1952,
+  "size": null
+ },
+ {
+  "slug": "ali-1",
+  "name": "Kabinet Ali Sastroamidjojo I",
+  "wiki": "First Ali Sastroamidjojo Cabinet",
+  "year": 1953,
+  "size": 20
+ },
+ {
+  "slug": "harahap",
+  "name": "Kabinet Burhanuddin Harahap",
+  "wiki": "Burhanuddin Harahap Cabinet",
+  "year": 1955,
+  "size": null
+ },
+ {
+  "slug": "ali-2",
+  "name": "Kabinet Ali Sastroamidjojo II",
+  "wiki": "Second Ali Sastroamidjojo Cabinet",
+  "year": 1956,
+  "size": 27
+ },
+ {
+  "slug": "djuanda",
+  "name": "Kabinet Djuanda",
+  "wiki": "Djuanda Cabinet",
+  "year": 1957,
+  "size": null
+ },
+ {
+  "slug": "dwikora",
+  "name": "Kabinet Kerja (Dwikora)",
+  "wiki": "Dwikora Cabinet",
+  "year": 1959,
+  "size": 104
+ },
+ {
+  "slug": "ampera",
+  "name": "Kabinet Ampera",
+  "wiki": "Ampera Cabinet",
+  "year": 1966,
+  "size": 30
+ },
+ {
+  "slug": "pembangunan-1",
+  "name": "Kabinet Pembangunan I",
+  "wiki": "First Development Cabinet",
+  "year": 1968,
+  "size": 25
+ },
+ {
+  "slug": "pembangunan-2",
+  "name": "Kabinet Pembangunan II",
+  "wiki": "Second Development Cabinet",
+  "year": 1973,
+  "size": 22
+ },
+ {
+  "slug": "pembangunan-3",
+  "name": "Kabinet Pembangunan III",
+  "wiki": "Third Development Cabinet",
+  "year": 1978,
+  "size": 24
+ },
+ {
+  "slug": "pembangunan-4",
+  "name": "Kabinet Pembangunan IV",
+  "wiki": "Fourth Development Cabinet",
+  "year": 1983,
+  "size": 32
+ },
+ {
+  "slug": "pembangunan-5",
+  "name": "Kabinet Pembangunan V",
+  "wiki": "Fifth Development Cabinet",
+  "year": 1988,
+  "size": 32
+ },
+ {
+  "slug": "pembangunan-6",
+  "name": "Kabinet Pembangunan VI",
+  "wiki": "Sixth Development Cabinet",
+  "year": 1993,
+  "size": null
+ },
+ {
+  "slug": "pembangunan-7",
+  "name": "Kabinet Pembangunan VII",
+  "wiki": "Seventh Development Cabinet",
+  "year": 1998,
+  "size": null
+ },
+ {
+  "slug": "reformasi-pembangunan",
+  "name": "Kabinet Reformasi Pembangunan",
+  "wiki": "Reformation Development Cabinet",
+  "year": 1998,
+  "size": null
+ },
+ {
+  "slug": "persatuan-nasional",
+  "name": "Kabinet Persatuan Nasional",
+  "wiki": "National Unity Cabinet",
+  "year": 1999,
+  "size": null
+ },
+ {
+  "slug": "gotong-royong",
+  "name": "Kabinet Gotong Royong",
+  "wiki": "Mutual Assistance Cabinet",
+  "year": 2001,
+  "size": null
+ },
+ {
+  "slug": "indonesia-bersatu",
+  "name": "Kabinet Indonesia Bersatu",
+  "wiki": "First United Indonesia Cabinet",
+  "year": 2004,
+  "size": null
+ },
+ {
+  "slug": "indonesia-bersatu-2",
+  "name": "Kabinet Indonesia Bersatu II",
+  "wiki": "Second United Indonesia Cabinet",
+  "year": 2009,
+  "size": 34
+ },
+ {
+  "slug": "kerja",
+  "name": "Kabinet Kerja",
+  "wiki": "Working Cabinet (Jokowi)",
+  "year": 2014,
+  "size": null
+ },
+ {
+  "slug": "indonesia-maju",
+  "name": "Kabinet Indonesia Maju",
+  "wiki": "Onward Indonesia Cabinet",
+  "year": 2019,
+  "size": 34
+ },
+ {
+  "slug": "merah-putih",
+  "name": "Kabinet Merah Putih",
+  "wiki": "Red and White Cabinet",
+  "year": 2024,
+  "size": 48
+ }
+]

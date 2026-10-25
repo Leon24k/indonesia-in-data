@@ -29,7 +29,7 @@ jobs:
         run: |
           node scripts/fetch-worldbank.mjs
           node scripts/fetch-owid.mjs
-          node scripts/scrape/peraturan-uu.mjs
+          node scripts/scrape/peraturan-rekap.mjs
 
       - name: Commit bila berubah
         run: |

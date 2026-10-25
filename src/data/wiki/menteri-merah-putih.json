@@ -1,0 +1,412 @@
+[
+ {
+  "nama": "Budi Gunawan",
+  "kementerian": "Coordinating Minister for Political and Security Affairs",
+  "partai": "Independent"
+ },
+ {
+  "nama": "Yusril Ihza Mahendra",
+  "kementerian": "Coordinating Minister for Legal, Human Rights, Immigration, and Correction",
+  "partai": "PBB"
+ },
+ {
+  "nama": "Airlangga Hartarto",
+  "kementerian": "Coordinating Minister for Economic Affairs",
+  "partai": "Golkar"
+ },
+ {
+  "nama": "Agus Harimurti Yudhoyono",
+  "kementerian": "Coordinating Minister for Infrastructure and Regional Development",
+  "partai": "Democratic Party (Indonesia)"
+ },
+ {
+  "nama": "Pratikno",
+  "kementerian": "Coordinating Minister for Human Development and Cultural Affairs",
+  "partai": "Independent"
+ },
+ {
+  "nama": "Muhaimin Iskandar",
+  "kementerian": "Coordinating Minister for Social Empowerment",
+  "partai": "National Awakening Party"
+ },
+ {
+  "nama": "Zulkifli Hasan",
+  "kementerian": "Coordinating Minister for Food Affairs",
+  "partai": "National Mandate Party"
+ },
+ {
+  "nama": "Bahlil Lahadalia",
+  "kementerian": "Coordinating Ministry for Downstreaming and Energy Transition",
+  "partai": "Golkar"
+ },
+ {
+  "nama": "Prasetyo Hadi",
+  "kementerian": "Minister of State Secretariat",
+  "partai": "Gerindra"
+ },
+ {
+  "nama": "Tito Karnavian",
+  "kementerian": "Minister of Home Affairs",
+  "partai": "Independent"
+ },
+ {
+  "nama": "Sugiono",
+  "kementerian": "Minister of Foreign Affairs",
+  "partai": "Gerindra"
+ },
+ {
+  "nama": "Sjafrie Sjamsoeddin",
+  "kementerian": "Minister of Defense",
+  "partai": "Independent"
+ },
+ {
+  "nama": "Supratman Andi Agtas",
+  "kementerian": "Minister of Law",
+  "partai": "Gerindra"
+ },
+ {
+  "nama": "Natalius Pigai",
+  "kementerian": "Minister of Human Rights",
+  "partai": "Independent"
+ },
+ {
+  "nama": "Agus Andrianto",
+  "kementerian": "Minister of Immigration and Correction",
+  "partai": "Independent"
+ },
+ {
+  "nama": "Sri Mulyani",
+  "kementerian": "Minister of Finance",
+  "partai": "Independent"
+ },
+ {
+  "nama": "Bahlil Lahadalia",
+  "kementerian": "Minister of Energy and Mineral Resources",
+  "partai": "Golkar"
+ },
+ {
+  "nama": "Agus Gumiwang Kartasasmita",
+  "kementerian": "Minister of Industry",
+  "partai": "Golkar"
+ },
+ {
+  "nama": "Budi Santoso",
+  "kementerian": "Minister of Trade",
+  "partai": "PAN"
+ },
+ {
+  "nama": "Amran Sulaiman",
+  "kementerian": "Minister of Agriculture",
+  "partai": "Independent"
+ },
+ {
+  "nama": "Hanif Faisol Nurofiq",
+  "kementerian": "Minister of Environment(Head of Environment Control Board)",
+  "partai": "PAN"
+ },
+ {
+  "nama": "Raja Juli Antoni",
+  "kementerian": "Minister of Forestry",
+  "partai": "PSI"
+ },
+ {
+  "nama": "Dudy Purwagandhi",
+  "kementerian": "Minister of Transportation",
+  "partai": "PAN"
+ },
+ {
+  "nama": "Sakti Wahyu Trenggono",
+  "kementerian": "Minister of Marine Affairs and Fisheries",
+  "partai": "PAN"
+ },
+ {
+  "nama": "Yassierli",
+  "kementerian": "Minister of Manpower",
+  "partai": "Independent"
+ },
+ {
+  "nama": "Dody Hanggodo",
+  "kementerian": "Minister of Public Works",
+  "partai": "Demokrat"
+ },
+ {
+  "nama": "Maruarar Sirait",
+  "kementerian": "Minister of Housing and Residential Area",
+  "partai": "Gerindra"
+ },
+ {
+  "nama": "Budi Gunadi Sadikin",
+  "kementerian": "Minister of Health",
+  "partai": "Independent"
+ },
+ {
+  "nama": "Abdul Mu'ti",
+  "kementerian": "Minister of Primary and Secondary Education",
+  "partai": "Independent"
+ },
+ {
+  "nama": "Satryo Soemantri Brodjonegoro",
+  "kementerian": "Minister of Higher Education, Science, and Technology",
+  "partai": "Independent"
+ },
+ {
+  "nama": "Nusron Wahid",
+  "kementerian": "Minister of Agrarian Affairs and Spatial Planning(Head of National Land Agency)",
+  "partai": "Golkar"
+ },
+ {
+  "nama": "Saifullah Yusuf",
+  "kementerian": "Minister of Social Affairs",
+  "partai": "PKB"
+ },
+ {
+  "nama": "Nasaruddin Umar",
+  "kementerian": "Minister of Religious Affairs",
+  "partai": "Independent"
+ },
+ {
+  "nama": "Meutya Hafid",
+  "kementerian": "Minister of Communication and Digital Affairs",
+  "partai": "Golkar"
+ },
+ {
+  "nama": "Budi Arie Setiadi",
+  "kementerian": "Minister of Cooperatives",
+  "partai": "Independent"
+ },
+ {
+  "nama": "Maman Abdurrahman",
+  "kementerian": "Minister of Micro, Small, and Medium Enterprises",
+  "partai": "Golkar"
+ },
+ {
+  "nama": "Arifah Choiri Fauzi",
+  "kementerian": "Minister of Women Empowerment and Child Protection",
+  "partai": "Independent"
+ },
+ {
+  "nama": "Rini Widyantini",
+  "kementerian": "Minister of State Apparatus Utilization and Bureaucratic Reform",
+  "partai": "Independent"
+ },
+ {
+  "nama": "Yandri Susanto",
+  "kementerian": "Minister of Villages and Development of Disadvantaged Regions",
+  "partai": "PAN"
+ },
+ {
+  "nama": "Iftitah Sulaiman Suryanagara",
+  "kementerian": "Minister of Transmigration",
+  "partai": "Demokrat"
+ },
+ {
+  "nama": "Rachmat Pambudy",
+  "kementerian": "Minister of National Development Planning(Head of National Development Planning Agency)",
+  "partai": "Gerindra"
+ },
+ {
+  "nama": "Erick Thohir",
+  "kementerian": "Minister of State-Owned Enterprises",
+  "partai": "Independent"
+ },
+ {
+  "nama": "Fadli Zon",
+  "kementerian": "Minister of Cultural Affairs",
+  "partai": "Gerindra"
+ },
+ {
+  "nama": "Widiyanti Putri",
+  "kementerian": "Minister of Tourism",
+  "partai": "Independent"
+ },
+ {
+  "nama": "Teuku Riefky Harsya",
+  "kementerian": "Minister of Creative Economy(Head of Creative Economy Agency)",
+  "partai": "Demokrat"
+ },
+ {
+  "nama": "Dito Ariotedjo",
+  "kementerian": "Minister of Youth and Sports",
+  "partai": "Golkar"
+ },
+ {
+  "nama": "Rosan Roeslani",
+  "kementerian": "Minister of Investment and Downstream Industry(Head of Investment Coordinating Board)",
+  "partai": "Independent"
+ },
+ {
+  "nama": "Abdul Kadir Karding",
+  "kementerian": "Minister of Indonesian Migrant Workers Protection(Head of Indonesian Migrant Workers Protection Board)",
+  "partai": "PKB"
+ },
+ {
+  "nama": "Wihaji",
+  "kementerian": "Minister of Population and Family Development(Head of National Population and Family Planning Board)",
+  "partai": "Golkar"
+ },
+ {
+  "nama": "Mochamad Irfan Yusuf",
+  "kementerian": "Minister of Hajj and Umrah",
+  "partai": "Gerindra"
+ },
+ {
+  "nama": "Lodewijk Freidrich Paulus",
+  "kementerian": "Deputy Coordinating Minister for Political and Security Affairs",
+  "partai": "Golkar"
+ },
+ {
+  "nama": "Otto Hasibuan",
+  "kementerian": "Deputy Coordinating Minister for Legal, Human Rights, Immigration, and Correction",
+  "partai": "Independent"
+ },
+ {
+  "nama": "Hanif Faisol Nurofiq",
+  "kementerian": "Deputy Coordinating Minister for Food Affairs",
+  "partai": "PAN"
+ },
+ {
+  "nama": "Bima Arya Sugiarto",
+  "kementerian": "Deputy Minister of Home Affairs",
+  "partai": "PAN"
+ },
+ {
+  "nama": "Anis Matta",
+  "kementerian": "Deputy Minister of Foreign Affairs",
+  "partai": "Gelora"
+ },
+ {
+  "nama": "Donny Ermawan Taufanto",
+  "kementerian": "Deputy Minister of Defense",
+  "partai": "Independent"
+ },
+ {
+  "nama": "Eddy Hiariej",
+  "kementerian": "Deputy Minister of Law",
+  "partai": "Independent"
+ },
+ {
+  "nama": "Thomas Djiwandono",
+  "kementerian": "Deputy Minister of Finance",
+  "partai": "Gerindra"
+ },
+ {
+  "nama": "Giring Ganesha",
+  "kementerian": "Deputy Minister of Cultural Affairs",
+  "partai": "PSI"
+ },
+ {
+  "nama": "Immanuel Ebenezer",
+  "kementerian": "Deputy Minister of Manpower",
+  "partai": "Gerindra"
+ },
+ {
+  "nama": "Christina Aryani",
+  "kementerian": "Deputy Minister of Indonesian Migrant Workers Protection(Deputy Head of Indonesian Migrant Workers Protection Board)",
+  "partai": "Golkar"
+ },
+ {
+  "nama": "Faisol Riza",
+  "kementerian": "Deputy Minister of Industry",
+  "partai": "PKB"
+ },
+ {
+  "nama": "Dyah Roro Esti",
+  "kementerian": "Deputy Minister of Trade",
+  "partai": "Golkar"
+ },
+ {
+  "nama": "Fahri Hamzah",
+  "kementerian": "Deputy Minister of Housing and Residential Area",
+  "partai": "Gelora"
+ },
+ {
+  "nama": "Ahmad Riza Patria",
+  "kementerian": "Deputy Minister of Villages and Development of Disadvantaged Regions",
+  "partai": "Gerindra"
+ },
+ {
+  "nama": "Sudaryono",
+  "kementerian": "Deputy Minister of Agriculture",
+  "partai": "Gerindra"
+ },
+ {
+  "nama": "Diaz Hendropriyono",
+  "kementerian": "Deputy Minister of Environment(Deputy Head of Environment Control Board)",
+  "partai": "PKP"
+ },
+ {
+  "nama": "Sulaiman Umar Siddiq",
+  "kementerian": "Deputy Minister of Forestry",
+  "partai": "Independent"
+ },
+ {
+  "nama": "Isyana Bagoes Oka",
+  "kementerian": "Deputy Minister of Population and Family Development(Deputy Head of National Population and Family Planning Board)",
+  "partai": "PSI"
+ },
+ {
+  "nama": "Ferry Juliantono",
+  "kementerian": "Deputy Minister of Cooperatives",
+  "partai": "Gerindra"
+ },
+ {
+  "nama": "Veronica Tan",
+  "kementerian": "Deputy Minister of Women Empowerment and Child Protection",
+  "partai": "Perindo"
+ },
+ {
+  "nama": "Taufik Hidayat",
+  "kementerian": "Deputy Minister of Youth and Sports",
+  "partai": "Gerindra"
+ },
+ {
+  "nama": "Dahnil Anzar Simanjuntak",
+  "kementerian": "Deputy Minister of Hajj and Umrah",
+  "partai": "Gerindra"
+ },
+ {
+  "nama": "General Agus Subiyanto",
+  "kementerian": "Commander of the National Armed Forces",
+  "partai": "Independent"
+ },
+ {
+  "nama": "Police General Listyo Sigit Prabowo",
+  "kementerian": "Chief of the National Police",
+  "partai": "Independent"
+ },
+ {
+  "nama": "Sanitiar Burhanuddin",
+  "kementerian": "Attorney General",
+  "partai": "Independent"
+ },
+ {
+  "nama": "Muhammad Herindra",
+  "kementerian": "Head of State Intelligence Agency",
+  "partai": "Independent"
+ },
+ {
+  "nama": "Anto Mukti Putranto",
+  "kementerian": "Chief of Presidential Staff",
+  "partai": "Independent"
+ },
+ {
+  "nama": "Hasan Nasbi",
+  "kementerian": "Head of Presidential Communication OfficeHead of Government Communications Agency",
+  "partai": "Independent"
+ },
+ {
+  "nama": "Luhut Binsar Pandjaitan",
+  "kementerian": "Chairman of National Economics Council",
+  "partai": "Golkar"
+ },
+ {
+  "nama": "Abdul Kadir Karding",
+  "kementerian": "Chief of Quarantine Agency",
+  "partai": "PKB"
+ },
+ {
+  "nama": "Teddy Indra Wijaya",
+  "kementerian": "Cabinet Secretary",
+  "partai": "Independent"
+ }
+]

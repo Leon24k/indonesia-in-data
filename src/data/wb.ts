@@ -36,6 +36,11 @@ import schoolTertiary from "./wb/school-tertiary.json";
 import eduSpending from "./wb/edu-spending.json";
 import healthSpending from "./wb/health-spending.json";
 import immunizationDpt from "./wb/immunization-dpt.json";
+import basicWater from "./wb/basic-water.json";
+import basicSanitation from "./wb/basic-sanitation.json";
+import electricityAccess from "./wb/electricity-access.json";
+import stunting from "./wb/stunting.json";
+import undernourishment from "./wb/undernourishment.json";
 import internetUsers from "./wb/internet-users.json";
 import mobileSubs from "./wb/mobile-subs.json";
 import employmentAgriculture from "./wb/employment-agriculture.json";
@@ -81,6 +86,11 @@ export const wb = {
   eduSpending: toPoints(eduSpending as Raw),
   healthSpending: toPoints(healthSpending as Raw),
   immunizationDpt: toPoints(immunizationDpt as Raw),
+  basicWater: toPoints(basicWater as Raw),
+  basicSanitation: toPoints(basicSanitation as Raw),
+  electricityAccess: toPoints(electricityAccess as Raw),
+  stunting: toPoints(stunting as Raw),
+  undernourishment: toPoints(undernourishment as Raw),
   internetUsers: toPoints(internetUsers as Raw),
   mobileSubs: toPoints(mobileSubs as Raw),
   employmentAgriculture: toPoints(employmentAgriculture as Raw),

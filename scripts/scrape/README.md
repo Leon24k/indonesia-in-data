@@ -14,7 +14,8 @@ Fase 1 — sudah jalan:
 | Indeks demokrasi V-Dem 1800–2025, HDI 1990–2023 | OWID | ✅ |
 | Kemiskinan nasional | BPS/Susenas (dikurasi manual) | ✅ 1976–2024 |
 | TI CPI | transparency.org (dikurasi) | ✅ 1995–2024 |
-| Jumlah UU per tahun 1945–2026 | JDIH Setneg (`node scripts/scrape/peraturan-uu.mjs`, 1 request) | ✅ otomatis, ikut cron mingguan |
+| Jumlah UU, PP, dan Perpres per tahun 1945–2026 | JDIH Setneg (`node scripts/scrape/peraturan-rekap.mjs`, 3 request) | ✅ otomatis, ikut cron mingguan |
+| Jumlah menteri per kabinet + roster Kabinet Merah Putih | Wikipedia EN (`node scripts/scrape/wikipedia-kabinet.mjs`) | ✅ kualitas perlu-verifikasi; 16/31 kabinet punya angka |
 | Kabinet, presiden, pemilu, peristiwa | Setkab/Setneg/KPU (dikurasi) | ✅ 1945–2024 |
 
 Fase 2 — ekspansi deret (skrip sudah disiapkan, menunggu bahan):
