@@ -10,25 +10,26 @@ A public "coming soon" landing page, with the full archive behind Google sign-in
 
 ![Eight decades in one line](docs/img/landing-chart.png)
 
-## What is in the archive (v0)
+## What is in the archive (v0.1)
 
-Eleven indicator series (around 475 data points) plus curated political records:
+Forty-five indicator series (around 2,500 data points) plus curated political records:
 
-| Series | Source | Coverage |
-| --- | --- | --- |
-| Real GDP growth | World Bank (WDI), from national BPS data | 1961–2025 |
-| CPI inflation (incl. the 1966 hyperinflation) | World Bank (WDI) | 1960–2025 |
-| National poverty rate | BPS, Susenas | 1976–2024 |
-| Unemployment rate | World Bank (WDI), from Sakernas | 1991–2025 |
-| Population | World Bank (WDI) | 1960–2025 |
-| Life expectancy at birth | World Bank (WDI) | 1960–2024 |
-| GNI per capita (Atlas method) | World Bank (WDI) | 1969–2025 |
-| Gini index | World Bank (WDI), from Susenas | 1984–2025 |
-| Central government debt | World Bank (WDI) | 1990–2009 |
-| Corruption Perceptions Index | Transparency International | 1995–2024 |
-| Laws enacted per year | Formappi/Setneg recap (estimate) | 2014–2023 |
+| Group | Series | Source | Coverage |
+| --- | --- | --- | --- |
+| Macro | GDP growth & per-capita, inflation, unemployment, GNI | World Bank (WDI) | 1960–2025 |
+| Macro (historic) | GDP per capita, colonial era onward | Maddison Project via OWID | 1815–2022 |
+| Trade & finance | Exports, imports, FDI, investment, savings, exchange rate, reserves, private credit | World Bank (WDI) | 1960–2025 |
+| Fiscal | Tax revenue, government expenditure, central debt | World Bank (WDI) | 1972–2009 |
+| Structure | Industry & agriculture shares, employment by sector | World Bank (WDI) | 1983–2025 |
+| Welfare | Poverty (BPS), Gini, life expectancy, infant & maternal mortality, fertility, HDI | BPS, World Bank, UNDP | 1960–2024 |
+| Education & health | Literacy, enrollment (primary/secondary/tertiary), education & health spending, DPT immunization | World Bank (WDI) | 1970–2025 |
+| Connectivity | Internet users, mobile subscriptions | World Bank (WDI) | 1990–2024 |
+| Governance | Corruption Perceptions Index; V-Dem liberal & electoral democracy indices (from 1900) | Transparency International, V-Dem via OWID | 1800–2025 |
+| Legislature | Laws enacted per year (estimate), women's share of parliament seats | Formappi/Setneg; World Bank (KPU/IPU) | 1955–2025 |
 
 Curated alongside the series: 8 presidential eras, 31 cabinets from Sjahrir I (1945) to Merah Putih (2024), 18 election results since 1955, and 12 historic shock events plotted on the charts.
+
+Sources that require registration (BPS WebAPI, Bank Indonesia SEKI, Kemenkeu DJPPR) and HTML scraping targets (peraturan.go.id, BPK IHPS, KPK) are on the pipeline roadmap.
 
 ### Data honesty
 

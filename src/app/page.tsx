@@ -158,11 +158,16 @@ export default function LandingPage() {
           <div className="mt-6 border-t border-ink">
             {cats.map((cat) => {
               const series = indicators.filter((i) => i.category === cat);
+              const shown = series.slice(0, 7).map((i) => i.name);
+              const rest = series.length - shown.length;
               return (
                 <div key={cat} className="grid gap-2 border-b border-ink py-5 sm:grid-cols-[220px_1fr_170px]">
                   <h3 className="font-display text-sm font-bold">{categoryLabels[cat]}</h3>
                   <p className="text-sm text-inksoft">
-                    {series.map((i) => i.name).join(" · ")}
+                    {shown.join(" · ")}
+                    {rest > 0 && (
+                      <span className="tnum ml-1 font-mono text-[11px] text-vault"> +{rest} deret lainnya</span>
+                    )}
                   </p>
                   <p className="tnum font-mono text-[10px] leading-relaxed text-inksoft sm:text-right">
                     {series.reduce((s, i) => s + i.points.length, 0)} titik ·{" "}

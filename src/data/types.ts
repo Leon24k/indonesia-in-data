@@ -10,7 +10,15 @@ export interface Point {
 
 export type Category = "ekonomi" | "sosial" | "tata-kelola" | "dpr";
 
-export type ValueFormat = "percent" | "people" | "usd" | "years" | "index" | "count";
+export type ValueFormat =
+  | "percent"
+  | "people"
+  | "usd"
+  | "usd-compact"
+  | "years"
+  | "index"
+  | "count"
+  | "number";
 
 export interface Indicator {
   id: string;

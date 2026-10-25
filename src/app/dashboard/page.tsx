@@ -2,19 +2,32 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import TimelineChart from "@/components/charts/TimelineChart";
 import { elections } from "@/data/elections";
-import { indicatorById, indicators } from "@/data/indicators";
+import {
+  categoryDescriptions,
+  categoryLabels,
+  indicatorById,
+  indicators,
+  indicatorsByCategory,
+} from "@/data/indicators";
+import type { Category } from "@/data/types";
 import { formatNumber, formatPercent, signed } from "@/lib/format";
 
 export const metadata: Metadata = { title: "Ringkasan" };
 
-const SMALL_CHARTS = ["inflasi", "kemiskinan", "gni-per-kapita", "gini", "cpi-korupsi", "pengangguran"];
+const HEADLINE = [
+  "pertumbuhan-pdb",
+  "inflasi",
+  "kemiskinan",
+  "pengangguran",
+  "gni-per-kapita",
+  "cpi-korupsi",
+];
+const CATS: Category[] = ["ekonomi", "sosial", "tata-kelola", "dpr"];
 
 export default function DashboardPage() {
   const gdp = indicatorById("pertumbuhan-pdb")!;
-  const nowYear = new Date().getFullYear();
 
-  const ledger = ["pertumbuhan-pdb", "inflasi", "kemiskinan", "pengangguran", "gni-per-kapita", "cpi-korupsi"]
-    .map((id) => indicatorById(id)!)
+  const ledger = HEADLINE.map((id) => indicatorById(id)!)
     .map((ind) => {
       const last = ind.points[ind.points.length - 1];
       const prev = ind.points[ind.points.length - 2];
@@ -24,6 +37,25 @@ export default function DashboardPage() {
 
   return (
     <div className="space-y-10">
+      {/* Navigasi kategori */}
+      <nav aria-label="Kategori arsip" className="flex flex-wrap gap-2">
+        {CATS.map((cat) => (
+          <a
+            key={cat}
+            href={`#${cat}`}
+            className="border border-ink bg-paper px-3.5 py-1.5 font-display text-xs font-bold transition-colors hover:bg-paperdeep"
+          >
+            {categoryLabels[cat]}
+            <span className="tnum ml-2 font-mono text-[10px] font-normal text-inksoft">
+              {indicatorsByCategory(cat).length}
+            </span>
+          </a>
+        ))}
+        <span className="tnum ml-auto self-center font-mono text-[10px] text-inksoft">
+          {indicators.length} deret · {indicators.reduce((s, i) => s + i.points.length, 0).toLocaleString("id-ID")}+ titik data
+        </span>
+      </nav>
+
       {/* Buku besar: angka terbaru */}
       <section aria-label="Angka terbaru">
         <div className="grid grid-cols-2 border border-ink sm:grid-cols-3 xl:grid-cols-6">
@@ -77,84 +109,74 @@ export default function DashboardPage() {
         </div>
       </section>
 
-      {/* Pelat kecil per indikator */}
-      <section aria-label="Indikator lain">
-        <div className="grid gap-5 md:grid-cols-2 xl:grid-cols-3">
-          {SMALL_CHARTS.map((id) => {
-            const ind = indicatorById(id)!;
-            return (
-              <div key={id} className="plate flex flex-col px-2.5 pb-2.5 pt-3">
-                <div className="flex items-baseline justify-between gap-2 px-1.5">
-                  <h2 className="font-display text-sm font-bold">{ind.name}</h2>
-                  <Link
-                    href={`/dashboard/indikator/${ind.id}`}
-                    className="tnum shrink-0 font-mono text-[9.5px] text-vault underline underline-offset-2"
-                  >
-                    detail →
-                  </Link>
-                </div>
-                <TimelineChart
-                  points={ind.points}
-                  format={ind.format}
-                  from={ind.chartFrom}
-                  height={165}
-                  logScale={id === "inflasi" ? false : ind.logScale}
-                />
-                <p className="tnum px-1.5 font-mono text-[9px] leading-snug text-inksoft">
-                  {ind.unit} · {ind.source}
-                </p>
-              </div>
-            );
-          })}
-        </div>
-      </section>
-
-      {/* DPR */}
-      <section aria-label="DPR dan pemilu">
-        <div className="grid gap-5 lg:grid-cols-[1fr_1.2fr]">
-          <div className="plate px-2.5 pb-3 pt-3">
-            <div className="flex items-baseline justify-between gap-2 px-1.5">
-              <h2 className="font-display text-sm font-bold">UU disahkan per tahun</h2>
-              <Link
-                href="/dashboard/indikator/uu-disahkan"
-                className="tnum font-mono text-[9.5px] text-vault underline underline-offset-2"
-              >
-                detail →
-              </Link>
+      {/* Bagian per kategori */}
+      {CATS.map((cat) => {
+        const series = indicatorsByCategory(cat);
+        return (
+          <section key={cat} id={cat} aria-label={categoryLabels[cat]} className="scroll-mt-32">
+            <div className="flex flex-wrap items-baseline justify-between gap-2 border-b-2 border-ink pb-2">
+              <h2 className="font-display text-xl font-bold sm:text-2xl">{categoryLabels[cat]}</h2>
+              <p className="text-xs text-inksoft">{categoryDescriptions[cat]}</p>
             </div>
-            <TimelineChart points={indicatorById("uu-disahkan")!.points} format="count" height={165} from={2013} to={nowYear} />
-            <p className="tnum px-1.5 font-mono text-[9px] text-inksoft">
-              estimasi Formappi/Setneg, akan diverifikasi dari peraturan.go.id
-            </p>
-          </div>
-          <div className="plate px-4 py-4">
-            <h2 className="font-display text-sm font-bold">Pemilu: pemenang & partisipasi</h2>
-            <table className="tnum mt-3 w-full font-mono text-[11px]">
-              <thead>
-                <tr className="border-b border-ink/40 text-left text-[9.5px] tracking-wider text-inksoft">
-                  <th className="py-1.5 pr-2 font-normal">TAHUN</th>
-                  <th className="py-1.5 pr-2 font-normal">JENIS</th>
-                  <th className="py-1.5 pr-2 font-normal">PEMENANG</th>
-                  <th className="py-1.5 text-right font-normal">PARTISIPASI</th>
-                </tr>
-              </thead>
-              <tbody>
-                {elections.map((e, i) => (
-                  <tr key={i} className="border-b border-ink/15 last:border-0">
-                    <td className="py-1.5 pr-2 font-bold">{e.year}</td>
-                    <td className="py-1.5 pr-2 text-inksoft">{e.kind === "legislatif" ? "DPR" : "Presiden"}</td>
-                    <td className="py-1.5 pr-2">
-                      {e.results[0].label}{" "}
-                      <span className="text-inksoft">{formatPercent(e.results[0].share, 1)}</span>
-                    </td>
-                    <td className="py-1.5 text-right text-inksoft">{e.turnout ? formatPercent(e.turnout, 1) : "-"}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-        </div>
-      </section>
+            <div className="mt-5 grid gap-5 md:grid-cols-2 xl:grid-cols-3">
+              {series.map((ind) => (
+                <div key={ind.id} className="plate flex flex-col px-2.5 pb-2.5 pt-3">
+                  <div className="flex items-baseline justify-between gap-2 px-1.5">
+                    <h3 className="font-display text-sm font-bold">{ind.name}</h3>
+                    <Link
+                      href={`/dashboard/indikator/${ind.id}`}
+                      className="tnum shrink-0 font-mono text-[9.5px] text-vault underline underline-offset-2"
+                    >
+                      detail →
+                    </Link>
+                  </div>
+                  <TimelineChart
+                    points={ind.points}
+                    format={ind.format}
+                    from={ind.chartFrom}
+                    height={165}
+                  />
+                  <p className="tnum px-1.5 font-mono text-[9px] leading-snug text-inksoft">
+                    {ind.unit} · {ind.source}
+                  </p>
+                </div>
+              ))}
+
+              {/* Tabel pemilu menempel di bagian DPR */}
+              {cat === "dpr" && (
+                <div className="plate px-4 py-4 md:col-span-2">
+                  <h3 className="font-display text-sm font-bold">Pemilu: pemenang & partisipasi</h3>
+                  <table className="tnum mt-3 w-full font-mono text-[11px]">
+                    <thead>
+                      <tr className="border-b border-ink/40 text-left text-[9.5px] tracking-wider text-inksoft">
+                        <th className="py-1.5 pr-2 font-normal">TAHUN</th>
+                        <th className="py-1.5 pr-2 font-normal">JENIS</th>
+                        <th className="py-1.5 pr-2 font-normal">PEMENANG</th>
+                        <th className="py-1.5 pr-2 font-normal">KURSI</th>
+                        <th className="py-1.5 text-right font-normal">PARTISIPASI</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {elections.map((e, i) => (
+                        <tr key={i} className="border-b border-ink/15 last:border-0">
+                          <td className="py-1.5 pr-2 font-bold">{e.year}</td>
+                          <td className="py-1.5 pr-2 text-inksoft">{e.kind === "legislatif" ? "DPR" : "Presiden"}</td>
+                          <td className="py-1.5 pr-2">
+                            {e.results[0].label}{" "}
+                            <span className="text-inksoft">{formatPercent(e.results[0].share, 1)}</span>
+                          </td>
+                          <td className="py-1.5 pr-2 text-inksoft">{e.dprSeats ?? "-"}</td>
+                          <td className="py-1.5 text-right text-inksoft">{e.turnout ? formatPercent(e.turnout, 1) : "-"}</td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              )}
+            </div>
+          </section>
+        );
+      })}
     </div>
   );
 }

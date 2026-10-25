@@ -20,6 +20,12 @@ export function formatUsd(v: number): string {
   return `US$${formatNumber(v, 0)}`;
 }
 
+export function formatUsdCompact(v: number): string {
+  if (v >= 1_000_000_000) return `US$${formatNumber(v / 1_000_000_000, 1)} mlr`;
+  if (v >= 1_000_000) return `US$${formatNumber(v / 1_000_000, 0)} jt`;
+  return formatUsd(v);
+}
+
 export function formatDelta(v: number, unit: string): string {
   const sign = v > 0 ? "+" : v < 0 ? "\u2212" : "";
   return `${sign}${formatNumber(Math.abs(v), 1)} ${unit}`;
@@ -44,6 +50,8 @@ export function formatValue(v: number, format: ValueFormat): string {
       return formatPeople(v);
     case "usd":
       return formatUsd(v);
+    case "usd-compact":
+      return formatUsdCompact(v);
     case "years":
       return `${formatNumber(v, 1)} thn`;
     default:
