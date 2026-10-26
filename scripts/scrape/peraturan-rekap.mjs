@@ -19,13 +19,26 @@ const JENIS = [
   { path: "perpres", file: "perpres-per-tahun.json", notes: { 2026: "Tahun berjalan" } },
 ];
 
+async function ambil(url, percobaan = 0) {
+  try {
+    const res = await fetch(url, {
+      signal: AbortSignal.timeout(30000),
+      headers: { "User-Agent": "indonesia-in-data/0.1 (arsip statistik pemerintah; kontak: lihat repo)" },
+    });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    return await res.text();
+  } catch (e) {
+    if (percobaan < 2) {
+      console.log(`  (${e.message}; coba lagi dalam 15 detik…)`);
+      await new Promise((r) => setTimeout(r, 15000));
+      return ambil(url, percobaan + 1);
+    }
+    throw e;
+  }
+}
+
 async function scrapeJenis({ path: jenisPath, file, notes }) {
-  const res = await fetch(`https://peraturan.go.id/${jenisPath}/rekapitulasi`, {
-    signal: AbortSignal.timeout(30000),
-    headers: { "User-Agent": "indonesia-in-data/0.1 (arsip statistik pemerintah; kontak: lihat repo)" },
-  });
-  if (!res.ok) throw new Error(`HTTP ${res.status} untuk ${jenisPath}`);
-  const html = await res.text();
+  const html = await ambil(`https://peraturan.go.id/${jenisPath}/rekapitulasi`);
 
   const years = [...new Set([...html.matchAll(/collapseOne_payment((?:19|20)\d{2})/g)].map((m) => m[1]))];
   if (years.length < 20) throw new Error(`Hanya ${years.length} tahun terbaca untuk ${jenisPath}; struktur mungkin berubah.`);
@@ -52,7 +65,18 @@ async function scrapeJenis({ path: jenisPath, file, notes }) {
 }
 
 await mkdir(OUT_DIR, { recursive: true });
+let gagal = 0;
 for (const j of JENIS) {
-  await scrapeJenis(j);
+  // Best-effort: server pemerintah kadang tak terjangkau dari CI (blokir IP cloud).
+  // Gagal satu jenis tidak boleh mematikan job; data lama tetap valid dipakai.
+  try {
+    await scrapeJenis(j);
+  } catch (e) {
+    gagal++;
+    console.error(`LEWATI ${j.path}: ${e.message} — memakai data tersimpan sebelumnya.`);
+  }
+}
+if (gagal === JENIS.length) {
+  console.log("Semua jenis gagal diakses kali ini; arsip tetap berjalan dengan data tersimpan.");
 }
 console.log("Selesai. Keluaran: src/data/jdih/*.json");
